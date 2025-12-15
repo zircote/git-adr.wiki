@@ -32,4 +32,4 @@ Lower minimum Python version to 3.11+.
 - Must include tomllib fallback for 3.10 (not needed for 3.11+)
 
 ---
-*Synced from git-adr on 2025-12-15 21:30 UTC*
+*Synced from git-adr on 2025-12-15 21:33 UTC*
