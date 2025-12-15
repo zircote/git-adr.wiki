@@ -46,4 +46,4 @@ as described by git-adr. This approach:
 - Existing file-based ADRs can be imported
 
 ---
-*Synced from git-adr on 2025-12-15 21:24 UTC*
+*Synced from git-adr on 2025-12-15 21:30 UTC*
