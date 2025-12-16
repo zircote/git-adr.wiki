@@ -48,4 +48,4 @@ Use subprocess to the git binary for all git operations.
 2. **GitPython**: Still shells out internally (no performance benefit), Windows reliability issues, recent security vulnerabilities
 
 ---
-*Synced from git-adr on 2025-12-16 07:23 UTC*
+*Synced from git-adr on 2025-12-16 07:38 UTC*

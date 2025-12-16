@@ -50,4 +50,4 @@ This is **acceptable scope creep** because:
 3. User explicitly requested
 
 ---
-*Synced from git-adr on 2025-12-16 07:23 UTC*
+*Synced from git-adr on 2025-12-16 07:38 UTC*

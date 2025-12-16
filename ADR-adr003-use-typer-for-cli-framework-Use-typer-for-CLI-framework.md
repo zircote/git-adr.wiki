@@ -35,4 +35,4 @@ Migrate from click to typer.
 - Additional dependency (though click is a transitive dep)
 
 ---
-*Synced from git-adr on 2025-12-16 07:23 UTC*
+*Synced from git-adr on 2025-12-16 07:38 UTC*
