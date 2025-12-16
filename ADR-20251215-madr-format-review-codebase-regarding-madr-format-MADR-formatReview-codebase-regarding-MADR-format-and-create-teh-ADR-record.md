@@ -4,7 +4,7 @@ Review codebase regarding MADR format and create teh ADR record
 | Property | Value |
 |----------|-------|
 | **ID** | 20251215-madr-format-review-codebase-regarding-madr-format |
-| **Status** | proposed |
+| **Status** | accepted |
 | **Date** | 2025-12-15 |
 
 # MADR format
@@ -110,4 +110,4 @@ Next steps
 - Encourage authors to follow the template and open ADRs via PRs for team review.
 
 ---
-*Synced from git-adr on 2025-12-15 21:33 UTC*
+*Synced from git-adr on 2025-12-16 02:58 UTC*

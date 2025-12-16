@@ -47,4 +47,4 @@ Then synthesizes answers into a complete ADR.
 - Requires terminal interactivity (not pure stdin/stdout)
 
 ---
-*Synced from git-adr on 2025-12-15 21:33 UTC*
+*Synced from git-adr on 2025-12-16 02:58 UTC*

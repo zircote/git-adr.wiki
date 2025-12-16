@@ -47,4 +47,4 @@ This is **acceptable scope creep** because:
 3. Tests caught real issues during development
 
 ---
-*Synced from git-adr on 2025-12-15 21:33 UTC*
+*Synced from git-adr on 2025-12-16 02:58 UTC*
