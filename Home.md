@@ -2,6 +2,10 @@
 
 ## Accepted
 
+- [20251216-use-importlibresources-for-bundled-templates: Use importlib.resources for bundled templates](ADR-20251216-use-importlibresources-for-bundled-templates-Use-importlibresources-for-bundled-templates)
+- [20251216-use-yamlsafe-load-for-template-parsing: Use yaml.safe_load() for template parsing](ADR-20251216-use-yamlsafe-load-for-template-parsing-Use-yamlsafeload-for-template-parsing)
+- [20251216-implement-lazy-loading-in-templatemanager: Implement lazy loading in TemplateManager](ADR-20251216-implement-lazy-loading-in-templatemanager-Implement-lazy-loading-in-TemplateManager)
+- [20251216-use-stdin-for-gh-cli-body-content: Use stdin for gh CLI body content](ADR-20251216-use-stdin-for-gh-cli-body-content-Use-stdin-for-gh-CLI-body-content)
 - [00000000-use-adrs: Use Architecture Decision Records](ADR-00000000-use-adrs-Use-Architecture-Decision-Records)
 - [adr007-separate-namespace-for-binary-artifacts: Separate namespace for binary artifacts](ADR-adr007-separate-namespace-for-binary-artifacts-Separate-namespace-for-binary-artifacts)
 - [adr006-use-yaml-frontmatter-markdown-for-adr-st: Use YAML frontmatter + Markdown for ADR storage format](ADR-adr006-use-yaml-frontmatter-markdown-for-adr-st-Use-YAML-frontmatter--Markdown-for-ADR-storage-format)
@@ -20,4 +24,4 @@ Review codebase regarding MADR format and create teh ADR record](ADR-20251215-ma
 - [adr005-ai-provider-priority-order: AI provider priority order](ADR-adr005-ai-provider-priority-order-AI-provider-priority-order)
 
 ---
-*Last updated: 2025-12-16 02:58 UTC*
+*Last updated: 2025-12-16 07:23 UTC*

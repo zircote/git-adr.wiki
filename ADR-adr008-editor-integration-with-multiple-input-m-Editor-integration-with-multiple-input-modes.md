@@ -47,4 +47,4 @@ Support multiple input modes for `git adr new`:
 - Must detect stdin vs interactive mode
 
 ---
-*Synced from git-adr on 2025-12-16 02:58 UTC*
+*Synced from git-adr on 2025-12-16 07:23 UTC*
