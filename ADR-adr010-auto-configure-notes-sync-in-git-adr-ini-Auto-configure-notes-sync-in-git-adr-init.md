@@ -36,4 +36,4 @@ Git notes are NOT pushed or fetched by default. Users will lose ADRs if they don
 - May conflict with existing notes configuration (handle gracefully)
 
 ---
-*Synced from git-adr on 2025-12-16 14:34 UTC*
+*Synced from git-adr on 2025-12-16 18:50 UTC*
