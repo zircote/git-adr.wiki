@@ -72,4 +72,4 @@ Code review confirmed:
 - reload() method available for cache invalidation
 
 ---
-*Synced from git-adr on 2025-12-16 07:38 UTC*
+*Synced from git-adr on 2025-12-16 14:34 UTC*

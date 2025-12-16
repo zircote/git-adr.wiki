@@ -65,4 +65,4 @@ Code review confirmed:
 - Body passed via stdin prevents escaping issues
 
 ---
-*Synced from git-adr on 2025-12-16 07:38 UTC*
+*Synced from git-adr on 2025-12-16 14:34 UTC*

@@ -110,4 +110,4 @@ Next steps
 - Encourage authors to follow the template and open ADRs via PRs for team review.
 
 ---
-*Synced from git-adr on 2025-12-16 07:38 UTC*
+*Synced from git-adr on 2025-12-16 14:34 UTC*
