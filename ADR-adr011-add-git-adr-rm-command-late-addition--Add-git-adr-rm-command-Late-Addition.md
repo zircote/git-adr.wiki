@@ -50,4 +50,4 @@ This is **acceptable scope creep** because:
 3. Similar pattern to existing `artifact-rm` command
 
 ---
-*Synced from git-adr on 2025-12-17 04:10 UTC*
+*Synced from git-adr on 2025-12-17 09:49 UTC*

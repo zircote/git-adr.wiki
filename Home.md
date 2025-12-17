@@ -37,5 +37,9 @@ Review codebase regarding MADR format and create teh ADR record](ADR-20251215-ma
 - [adr003-use-typer-for-cli-framework: Use typer for CLI framework](ADR-adr003-use-typer-for-cli-framework-Use-typer-for-CLI-framework)
 - [adr005-ai-provider-priority-order: AI provider priority order](ADR-adr005-ai-provider-priority-order-AI-provider-priority-order)
 
+## Proposed
+
+- [20251217-rename-homebrew-tap-to-follow-naming-conventions: Rename Homebrew tap to follow naming conventions](ADR-20251217-rename-homebrew-tap-to-follow-naming-conventions-Rename-Homebrew-tap-to-follow-naming-conventions)
+
 ---
-*Last updated: 2025-12-17 04:10 UTC*
+*Last updated: 2025-12-17 09:49 UTC*

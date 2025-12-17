@@ -120,4 +120,4 @@ Summary
 - We will disable UPX for all PyInstaller outputs (EXE and COLLECT: upx=False / --noupx). This reduces security/tooling friction and startup latency at the cost of larger binaries. The size trade-off is acceptable given the compatibility, security, and user experience benefits.
 
 ---
-*Synced from git-adr on 2025-12-17 04:10 UTC*
+*Synced from git-adr on 2025-12-17 09:49 UTC*

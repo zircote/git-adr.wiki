@@ -32,4 +32,4 @@ Priority order: OpenAI → Anthropic → Other providers → Ollama
 - All providers supported via langchain abstraction
 
 ---
-*Synced from git-adr on 2025-12-17 04:10 UTC*
+*Synced from git-adr on 2025-12-17 09:49 UTC*

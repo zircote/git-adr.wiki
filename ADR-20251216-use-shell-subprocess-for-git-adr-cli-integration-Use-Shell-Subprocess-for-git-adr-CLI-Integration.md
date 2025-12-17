@@ -128,4 +128,4 @@ Actionable next steps (implementation checklist)
 Decision recorded by: Architecture team for git-adr Claude Skill.
 
 ---
-*Synced from git-adr on 2025-12-17 04:10 UTC*
+*Synced from git-adr on 2025-12-17 09:49 UTC*

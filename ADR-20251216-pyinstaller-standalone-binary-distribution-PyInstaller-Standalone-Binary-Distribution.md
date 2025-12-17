@@ -97,4 +97,4 @@ Summary
 - We will adopt PyInstaller onedir mode to produce and publish per-platform standalone binaries for git-adr (commit 93cd798). The approach satisfies the primary drivers (zero-dep install, <1s startup, cross-platform CI builds, and artifact size control) while keeping build/debug complexity manageable. Ongoing costs include maintaining build scripts, signing/notarization, and monitoring PyInstaller compatibility with our dependencies.
 
 ---
-*Synced from git-adr on 2025-12-17 04:10 UTC*
+*Synced from git-adr on 2025-12-17 09:49 UTC*

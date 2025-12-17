@@ -37,4 +37,4 @@ Attach ADRs to the repository root tree object, with related commit SHAs stored 
 - Related commits tracked in `linked-commits` metadata field
 
 ---
-*Synced from git-adr on 2025-12-17 04:10 UTC*
+*Synced from git-adr on 2025-12-17 09:49 UTC*

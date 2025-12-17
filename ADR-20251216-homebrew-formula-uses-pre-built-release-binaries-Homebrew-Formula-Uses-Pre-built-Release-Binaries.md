@@ -107,4 +107,4 @@ Implementation notes (technical)
 - Keep SHA256 updated per release and include clear comments in the formula about the provenance (GitHub Releases tag) and how to update checksums when bumping versions.
 
 ---
-*Synced from git-adr on 2025-12-17 04:10 UTC*
+*Synced from git-adr on 2025-12-17 09:49 UTC*

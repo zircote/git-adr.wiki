@@ -84,4 +84,4 @@ Neutral
 Tags: claude-skill, git-adr, data-format, token-efficiency
 
 ---
-*Synced from git-adr on 2025-12-17 04:10 UTC*
+*Synced from git-adr on 2025-12-17 09:49 UTC*
