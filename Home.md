@@ -4,11 +4,20 @@
 
 - [20251216-pyinstaller-standalone-binary-distribution: PyInstaller Standalone Binary Distribution](ADR-20251216-pyinstaller-standalone-binary-distribution-PyInstaller-Standalone-Binary-Distribution)
 - [20251216-drop-macos-intel-binary-builds: Drop macOS Intel Binary Builds](ADR-20251216-drop-macos-intel-binary-builds-Drop-macOS-Intel-Binary-Builds)
+- [20251216-curated-command-subset-for-claude-skill: Curated Command Subset for Claude Skill](ADR-20251216-curated-command-subset-for-claude-skill-Curated-Command-Subset-for-Claude-Skill)
+- [20251216-use-structured-yaml-format-for-adr-summaries: Use Structured YAML Format for ADR Summaries](ADR-20251216-use-structured-yaml-format-for-adr-summaries-Use-Structured-YAML-Format-for-ADR-Summaries)
 - [20251216-use-importlibresources-for-bundled-templates: Use importlib.resources for bundled templates](ADR-20251216-use-importlibresources-for-bundled-templates-Use-importlibresources-for-bundled-templates)
 - [20251216-homebrew-formula-bundles-all-extras: Homebrew Formula Bundles All Extras](ADR-20251216-homebrew-formula-bundles-all-extras-Homebrew-Formula-Bundles-All-Extras)
 - [20251216-use-yamlsafe-load-for-template-parsing: Use yaml.safe_load() for template parsing](ADR-20251216-use-yamlsafe-load-for-template-parsing-Use-yamlsafeload-for-template-parsing)
+- [20251216-implement-progressive-loading-architecture-for: Implement Progressive Loading Architecture for Skill](ADR-20251216-implement-progressive-loading-architecture-for-Implement-Progressive-Loading-Architecture-for-Skill)
+- [20251216-ci-gate-before-binary-builds: CI Gate Before Binary Builds](ADR-20251216-ci-gate-before-binary-builds-CI-Gate-Before-Binary-Builds)
+- [20251216-enforce-read-only-configuration-by-default: Enforce Read-Only Configuration by Default](ADR-20251216-enforce-read-only-configuration-by-default-Enforce-Read-Only-Configuration-by-Default)
+- [20251216-use-shell-subprocess-for-git-adr-cli-integration: Use Shell Subprocess for git-adr CLI Integration](ADR-20251216-use-shell-subprocess-for-git-adr-cli-integration-Use-Shell-Subprocess-for-git-adr-CLI-Integration)
+- [20251216-homebrew-formula-uses-pre-built-release-binaries: Homebrew Formula Uses Pre-built Release Binaries](ADR-20251216-homebrew-formula-uses-pre-built-release-binaries-Homebrew-Formula-Uses-Pre-built-Release-Binaries)
+- [20251216-extend-existing-git-adr-skill-rather-than-replace: Extend Existing git-adr Skill Rather Than Replace](ADR-20251216-extend-existing-git-adr-skill-rather-than-replace-Extend-Existing-git-adr-Skill-Rather-Than-Replace)
 - [20251216-github-issue-creation-command: GitHub Issue Creation Command](ADR-20251216-github-issue-creation-command-GitHub-Issue-Creation-Command)
 - [20251216-implement-lazy-loading-in-templatemanager: Implement lazy loading in TemplateManager](ADR-20251216-implement-lazy-loading-in-templatemanager-Implement-lazy-loading-in-TemplateManager)
+- [20251216-disable-upx-compression-for-pyinstaller-binaries: Disable UPX Compression for PyInstaller Binaries](ADR-20251216-disable-upx-compression-for-pyinstaller-binaries-Disable-UPX-Compression-for-PyInstaller-Binaries)
 - [20251216-use-stdin-for-gh-cli-body-content: Use stdin for gh CLI body content](ADR-20251216-use-stdin-for-gh-cli-body-content-Use-stdin-for-gh-CLI-body-content)
 - [20251216-git-hooks-and-sdlc-integration: Git Hooks and SDLC Integration](ADR-20251216-git-hooks-and-sdlc-integration-Git-Hooks-and-SDLC-Integration)
 - [00000000-use-adrs: Use Architecture Decision Records](ADR-00000000-use-adrs-Use-Architecture-Decision-Records)
@@ -29,4 +38,4 @@ Review codebase regarding MADR format and create teh ADR record](ADR-20251215-ma
 - [adr005-ai-provider-priority-order: AI provider priority order](ADR-adr005-ai-provider-priority-order-AI-provider-priority-order)
 
 ---
-*Last updated: 2025-12-16 19:04 UTC*
+*Last updated: 2025-12-17 04:10 UTC*

@@ -149,4 +149,4 @@ Implementation notes / operational recommendations
 Status: accepted (implementation started in commit d9fc97c).
 
 ---
-*Synced from git-adr on 2025-12-16 19:04 UTC*
+*Synced from git-adr on 2025-12-17 04:10 UTC*

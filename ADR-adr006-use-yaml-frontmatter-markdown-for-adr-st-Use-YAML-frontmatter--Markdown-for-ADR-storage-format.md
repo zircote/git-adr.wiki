@@ -36,4 +36,4 @@ Use YAML frontmatter followed by Markdown body.
 - YAML parsing adds dependency
 
 ---
-*Synced from git-adr on 2025-12-16 19:04 UTC*
+*Synced from git-adr on 2025-12-17 04:10 UTC*
